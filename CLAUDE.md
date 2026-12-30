@@ -17,8 +17,8 @@ one dataset across devices.
 
 ## Stack
 
-- **Next.js 14** (App Router) — `app/` directory
-- **React 18** — the entire UI is one client component
+- **Next.js 15** (App Router) — `app/` directory
+- **React 19** — the entire UI is one client component
 - **Supabase** (`@supabase/supabase-js`) — Postgres, single-row JSON store
 - **lucide-react** — icons
 - **Anthropic Messages API** — optional, client-side, for ingredient suggestions
